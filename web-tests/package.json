@@ -1,0 +1,36 @@
+{
+  "name": "profileinator-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "node --test test/*.test.ts",
+    "import": "node scripts/import.ts",
+    "tools": "node --env-file=.env.local scripts/tools.ts",
+    "backup": "node --env-file=.env.local scripts/backup.ts",
+    "eval": "node --env-file=.env.local scripts/eval.ts",
+    "upload": "node --env-file=.env.local scripts/upload.ts",
+    "port": "node --env-file=.env.local scripts/port-desktop.ts"
+  },
+  "dependencies": {
+    "@vercel/oidc": "^6.0.0",
+    "d3-force": "^3.0.1",
+    "mcp-handler": "^2.5.0",
+    "next": "^16.5.1",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "uploadthing": "^7.7.4",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.3",
+    "@types/d3-force": "^3.0.10",
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.3",
+    "typescript": "^7.0.2"
+  }
+}
